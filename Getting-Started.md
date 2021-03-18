@@ -1,1 +1,1 @@
-Install the nuget package into your project (coming soon)
+Download the latest release, and reference LibDotNetParser.dll into your project. Make sure to copy the framework directory into your project bin/debug folder (If you are not using Cosmos) or copy it into the filesystem.
